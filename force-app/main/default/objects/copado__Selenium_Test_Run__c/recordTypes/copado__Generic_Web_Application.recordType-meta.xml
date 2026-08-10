@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Test a generic web application</description>
+    <fullName>copado__Generic_Web_Application</fullName>
+    <label>Generic Web Application</label>
+    <picklistValues>
+        <picklist>copado__Last_Status__c</picklist>
+        <values>
+            <default>false</default>
+            <fullName>Completed successfully</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Completed with errors</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>In Progress</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Provider Failure</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Queued</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Starting</fullName>
+        </values>
+    </picklistValues>
+</RecordType>

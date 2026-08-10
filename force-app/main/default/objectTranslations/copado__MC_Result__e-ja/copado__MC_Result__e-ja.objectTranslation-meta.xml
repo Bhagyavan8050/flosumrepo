@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>copado__MC_Result__e-ja</fullName>
+    <caseValues>
+        <plural>false</plural>
+        <value><!-- MC Result --></value>
+    </caseValues>
+</CustomObjectTranslation>

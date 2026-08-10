@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Record Type for free of charge PMD integration</description>
+    <fullName>copado__PMD</fullName>
+    <label>PMD</label>
+    <picklistValues>
+        <picklist>copado__CodeScan_Version__c</picklist>
+        <values>
+            <default>false</default>
+            <fullName>Cloud</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>On-premise SonarQube</fullName>
+        </values>
+    </picklistValues>
+</RecordType>
