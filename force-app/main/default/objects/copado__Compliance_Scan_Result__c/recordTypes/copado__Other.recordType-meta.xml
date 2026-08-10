@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Use this record type to capture non-Salesforce scan results.</description>
+    <fullName>copado__Other</fullName>
+    <label>Other</label>
+    <picklistValues>
+        <picklist>copado__Highest_Rule_Action__c</picklist>
+        <values>
+            <default>false</default>
+            <fullName>Abort Process</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Continue with alert</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Document Only</fullName>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>copado__Highest_Severity__c</picklist>
+        <values>
+            <default>false</default>
+            <fullName>Critical</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>High</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Low</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Medium</fullName>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>copado__Status__c</picklist>
+        <values>
+            <default>false</default>
+            <fullName>Completed - Findings detected</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Completed - No Findings</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Completed - Resolved</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Error</fullName>
+        </values>
+        <values>
+            <default>true</default>
+            <fullName>In Progress</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Under Investigation</fullName>
+        </values>
+    </picklistValues>
+</RecordType>

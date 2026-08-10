@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <description>Select a Data Template to be deployed in a point and click process.</description>
+    <fullName>copado__Data_Deployment</fullName>
+    <label>Data Deployment</label>
+    <picklistValues>
+        <picklist>copado__Execution_Context__c</picklist>
+        <values>
+            <default>true</default>
+            <fullName>Deployment</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Other</fullName>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>copado__Schedule__c</picklist>
+        <values>
+            <default>false</default>
+            <fullName>Deploy later</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Deploy now</fullName>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>copado__Status__c</picklist>
+        <values>
+            <default>false</default>
+            <fullName>Cancelled</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Completed Successfully</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Completed with Errors</fullName>
+        </values>
+        <values>
+            <default>true</default>
+            <fullName>Draft</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>In progress</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Merge Conflict</fullName>
+        </values>
+        <values>
+            <default>false</default>
+            <fullName>Scheduled</fullName>
+        </values>
+    </picklistValues>
+</RecordType>

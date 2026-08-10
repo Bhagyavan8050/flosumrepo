@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>copado__Quality_Gate_Action__mdt-ja</fullName>
+    <caseValues>
+        <plural>false</plural>
+        <value><!-- Quality Gate Action --></value>
+    </caseValues>
+</CustomObjectTranslation>

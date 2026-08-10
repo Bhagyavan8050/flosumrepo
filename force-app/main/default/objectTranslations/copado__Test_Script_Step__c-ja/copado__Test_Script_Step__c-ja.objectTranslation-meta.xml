@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>copado__Test_Script_Step__c-ja</fullName>
+    <caseValues>
+        <plural>false</plural>
+        <value>テストスクリプトステップ</value>
+    </caseValues>
+    <layouts>
+        <layout>Script Step Layout</layout>
+        <sections>
+            <label><!-- New Section --></label>
+            <section>New Section</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>スクリプトステップ名</nameFieldLabel>
+</CustomObjectTranslation>

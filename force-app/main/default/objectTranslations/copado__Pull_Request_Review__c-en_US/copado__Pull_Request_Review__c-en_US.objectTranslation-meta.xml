@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>copado__Pull_Request_Review__c-en_US</fullName>
+    <layouts>
+        <layout>Pull Request Review Layout</layout>
+        <sections>
+            <label><!-- URLs + Comments --></label>
+            <section>URLs + Comments</section>
+        </sections>
+    </layouts>
+</CustomObjectTranslation>

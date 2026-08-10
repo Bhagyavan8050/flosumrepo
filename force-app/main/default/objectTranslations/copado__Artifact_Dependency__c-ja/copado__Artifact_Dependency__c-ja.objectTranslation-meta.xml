@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>copado__Artifact_Dependency__c-ja</fullName>
+    <caseValues>
+        <plural>false</plural>
+        <value>パッケージの依存性</value>
+    </caseValues>
+    <nameFieldLabel>アーティファクトの依存関係</nameFieldLabel>
+</CustomObjectTranslation>
